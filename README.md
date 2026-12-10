@@ -102,10 +102,6 @@ It allows students to identify available faculty members, faculty to manage thei
 | Development Environment | Visual Studio Code |
 | Deployment | Render |
 
-*Note: Update this table to reflect the technologies actually implemented in the final application.*
-
----
-
  🗄️ Database Management
 
 The application uses a centralized database to manage:
@@ -144,7 +140,7 @@ Screenshots will be added here to demonstrate the application's actual interface
 |---|---|
 | Login Page | <img width="1600" height="608" alt="image" src="https://github.com/user-attachments/assets/65b11d93-e3f4-443c-8acb-f54c2ce79dee"/>
 | Student Dashboard |<img width="1600" height="685" alt="image" src="https://github.com/user-attachments/assets/ddc76fc3-5cf5-46e9-8505-f7ac44cb9483" />
- |<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/694d296e-ab77-4f96-9c6b-c1d7f290d5fe" />|
+ ||
 | Faculty Dashboard | <img width="1600" height="635" alt="image" src="https://github.com/user-attachments/assets/8136de1a-3d79-45f6-8dc5-9d61f39f8ef2" />
  |<img width="1600" height="592" alt="image" src="https://github.com/user-attachments/assets/3af120e7-93d5-4435-8af0-c3c134ab5e5c" />|<img width="1600" height="618" alt="image" src="https://github.com/user-attachments/assets/deb84371-7d61-4dd0-a5a2-e0ed50c31e21" />
 | HOD Dashboard | <img width="1600" height="678" alt="image" src="https://github.com/user-attachments/assets/24ac1128-16f4-48b5-9579-ee9cc4b0bda1" />
