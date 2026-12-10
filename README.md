@@ -142,8 +142,7 @@ Screenshots will be added here to demonstrate the application's actual interface
 
 | Module | Screenshot |
 |---|---|
-| Login Page | `<img width="1600" height="608" alt="image" src="https://github.com/user-attachments/assets/65b11d93-e3f4-443c-8acb-f54c2ce79dee"/>`|`<img width="1600" height="685" alt="image" src="https://github.com/user-attachments/assets/229312e0-f940-47bf-90c2-8aece938116d" />`
-
+| Login Page | <img width="1600" height="608" alt="image" src="https://github.com/user-attachments/assets/65b11d93-e3f4-443c-8acb-f54c2ce79dee"/>
 | Student Dashboard | Add `screenshots/student-dashboard.png` |
 | Faculty Dashboard | Add `screenshots/faculty-dashboard.png` |
 | HOD Dashboard | Add `screenshots/hod-dashboard.png` |
