@@ -202,7 +202,7 @@ Open the local URL displayed in your terminal.
 
 The application is planned to be deployed using Render.
 
-**Live Application:** Add your deployed URL here.
+Live Application: https://facultyconnect-ke4n.onrender.com
 
 ---
  🔮 Future Enhancements
